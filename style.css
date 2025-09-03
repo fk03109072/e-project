@@ -1,0 +1,9 @@
+.logo {
+    height: 10vh;
+    width: 15vh;
+  
+}
+.nav-item {
+    font-weight: bold;
+    padding: 8px 10px;
+}
